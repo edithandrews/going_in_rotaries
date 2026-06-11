@@ -1,4 +1,5 @@
-data/
+data/*
+!data/pages_clean.json
 __pycache__/
 *.pyc
 .env
